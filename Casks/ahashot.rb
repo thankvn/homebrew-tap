@@ -1,6 +1,6 @@
 cask "ahashot" do
-  version "1.0.1"
-  sha256 "2d937a5037d349ef5e55a86b0278748a90f00c5627acab9e9bf9d1024aceafb2"
+  version "1.0.2"
+  sha256 "262cfa6ccc2a9a13965297c90e330577fe701d057d89741bcfd660a2e77bf5ca"
 
   url "https://shot.ahabox.app/download/AhaShot-#{version}.dmg"
   name "AhaShot"
