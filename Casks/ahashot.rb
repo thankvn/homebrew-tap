@@ -1,13 +1,13 @@
 cask "ahashot" do
-  version "1.0.7"
-  sha256 "cb0138ed560feabf35b053771b333d5dac182ff0f98057185fe919ba9f74b312"
+  version "1.0.8"
+  sha256 "0e748da418310355d28ec0ebf8944c55e18b98ac2b8eca70b36f0c60c780a283"
 
   url "https://ahashot.app/download/AhaShot-#{version}.dmg"
   name "AhaShot"
   desc "Screenshot, annotation, OCR and redaction tool"
   homepage "https://ahashot.app/"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: ">= :monterey"
 
   app "AhaShot.app"
 
